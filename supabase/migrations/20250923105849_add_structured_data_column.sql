@@ -1,0 +1,1 @@
+alter table "public"."conversation_details" add column if not exists "structured_response" jsonb;

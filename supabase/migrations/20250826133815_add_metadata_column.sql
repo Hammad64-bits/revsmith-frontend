@@ -1,0 +1,1 @@
+alter table "public"."external_integration_tool" add column if not exists "metadata" jsonb;

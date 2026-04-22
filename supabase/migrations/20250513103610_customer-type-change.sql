@@ -1,0 +1,1 @@
+alter table "public"."subscriptions" alter column "customer_id" set data type text using "customer_id"::text;

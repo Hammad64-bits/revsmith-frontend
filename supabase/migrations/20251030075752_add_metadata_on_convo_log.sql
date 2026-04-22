@@ -1,0 +1,1 @@
+alter table "public"."conversation_log" add column "metadata" jsonb;

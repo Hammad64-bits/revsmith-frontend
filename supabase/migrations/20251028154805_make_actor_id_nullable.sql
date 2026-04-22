@@ -1,0 +1,1 @@
+alter table "public"."conversation_log" alter column "actor_id" drop not null;

@@ -1,0 +1,157 @@
+# http://revsmith.ai llms-full.txt
+
+## AI Customer Support Automation
+# Talks like a human. Works like an entire support team.
+Automate 80% of your customer support with agents that talk to customers, call your tools, and get things done — 24/7, across WhatsApp, Instagram, webchat, and more.
+Create your free Agent
+
+## Everything You Need for AI Support
+
+### No Code, No Engineering
+Set up in minutes — not weeks. Business users can launch, test, and tweak without writing a single line of code.
+
+### Secure Cloud Infrastructure
+We use AWS and other enterprise-grade cloud services — your data is encrypted in transit and at rest, and stays where you control it.
+
+### Fails Gracefully
+Your agent knows when to stop guessing. Confident fallback handling, human handoff, and logging mean you never lose trust.
+
+### Always Improving
+You get feedback loops, observability, and easy edit access. Tune responses, monitor actions, and evolve your support without needing dev time.
+
+## How It Works
+Get started in minutes, scale to thousands of users. Our simple 6-step process gets you from setup to success.
+
+### Configure Your Agent
+Instruct your agent in natural language. Pick the tone, set fallback behavior, and define when (and how) to escalate to a human.
+
+### Upload Your Data
+Connect knowledge bases, Policies, FAQs, site links, or plain text — your agent learns instantly.
+
+### Go Live in Minutes
+Deploy your AI agent across WhatsApp, Instagram, web chat, or wherever your customers message.
+
+### Connect Tools
+Integrate with 3rd party platforms like Calendly, Shopify etc. Or connect your own custom APIs in minutes — Our agents don't just reply, they do things.
+
+### Scale Without Headcount
+Support thousands of queries, 24/7, without ever adding another seat to your support team.
+
+## Designed for Modern Support Te
+
+### Plug & Play
+Connect to 3rd-party systems in seconds
+
+### Omnichannel
+Be where your customers are — WhatsApp, Instagram, Messenger, Webchat and more. One agent, everywhere.
+
+### Bring Your Own Tools
+Custom APIs? No problem. Connect your internal systems with just a URL and a sample response — setup takes minutes, not months.
+
+### Knows When to Tap Out
+If the AI can’t solve it, it knows when to back off. You choose the threshold — we handle the transfer to a human agent, instantly.
+
+### Sees, Hears, Responds
+Understands voice notes and images. Go beyond text — RevSmith agents can process media like a human, for a truly conversational experience.
+
+### Full Visibility
+Every action, fully traceable. Track every message, tool call, and fallback in real-time — with clear logs and the ability to step in or hand off to a human at any point.
+
+### Perfectly On-Brand
+Feels like you, not a robot. Your tone, your voice, your workflows — our agents mirror your brand’s personality by default.
+
+### Speaks Your Customer’s Language
+Supports 70+ languages out of the box. From English to Arabic and from Spanish to Urdu — your agent sounds local, wherever your customers are.
+
+### Simple, transparent pricing
+## Pricing
+Build your first AI customer support agent for free.
+Scale to unlimited conversations, channels, and enterprise features as you grow.
+
+#Monthly and Yearly Pricing
+
+### Free Forever
+Free
+Try Now
+
+#### Free Plan Includes:
+- 1 AI agent
+- 200 AI messages/month
+- 1 AI Action
+- Train on 20 Links
+- Train on 2MB of Data
+- Deploy on 2 channels
+- 1 User
+
+### Starter
+$30/month
+$288/year
+
+Subscribe
+
+#### Starter plan includes:
+- 1 AI agent
+- 2,000 AI messages/month
+- 5 AI Actions
+- Train on 20 Links
+- Train on 10MB of Data
+- Deploy on 5 channels
+- 3 Users
+
+Popular
+
+### Scale
+$100/month
+$960/year
+
+#### Everything on Starter plus:
+
+- 2 AI agents
+- 8,000 AI messages/month
+- 5 AI Actions
+- Train on 100 Links
+- Train on 20MB of Data
+- Deploy on 5 channels
+- 5 Users
+- Sentiment and Contact reason Analysis
+
+### Premium
+
+$300/month
+$2880/year
+
+Subscribe
+
+#### Everything on Scale plus:
+
+- 5 AI agents
+- 30,000 AI messages/month
+- 10 AI Actions
+- Train on 500 Links
+- Train on 40MB of Data
+- Deploy on 5 channels
+- 10 Users
+- Sentiment and Contact reason Analysis
+
+### Enterprise
+
+Custom
+
+Talk to us
+
+#### Everything on Premium plus:
+
+- 5+ AI agents
+- Unlimited AI messages/month
+- Unlimited AI Actions
+- Train on unlimited Links
+- Custom Integration Requests
+- Dedicated Account Manager
+- Priority Support
+
+## Let Every Interaction Speak Volumes.
+Create your free Agent
+
+## RevSmith Overview
+https://revsmith.ai/about-us2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/confirm-instagram-link2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/confirm-whatsapp-link2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/contact-us2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/pricing2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/privacy2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/terms2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/success2025-08-19T08:13:58.821Zdaily0.7https://revsmith.ai/widget2025-08-19T08:13:58.821Zdaily0.7
+

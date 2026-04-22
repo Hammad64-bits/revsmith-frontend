@@ -1,0 +1,1 @@
+alter table "public"."conversation_detail_tool_call" add column "sources" text[];

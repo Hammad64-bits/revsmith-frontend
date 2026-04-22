@@ -1,0 +1,1 @@
+alter table public.agents add column if not exists human_handoff boolean default true;

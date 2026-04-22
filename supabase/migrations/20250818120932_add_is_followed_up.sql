@@ -1,0 +1,1 @@
+alter table "public"."customer" add column if not exists "name" text default ''::text;

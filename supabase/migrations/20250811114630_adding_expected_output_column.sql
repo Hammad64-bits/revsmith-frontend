@@ -1,0 +1,1 @@
+alter table "public"."custom_integration_tool" add column "expected_output" jsonb;

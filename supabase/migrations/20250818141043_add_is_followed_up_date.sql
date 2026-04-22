@@ -1,0 +1,1 @@
+alter table "public"."conversations" add column "is_followed_up_date" timestamp with time zone;

@@ -1,0 +1,1 @@
+alter table "public"."knowledge_bases" add column "status" text not null default 'pending'::text;

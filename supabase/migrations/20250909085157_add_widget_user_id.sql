@@ -1,0 +1,1 @@
+alter table "public"."customer" add column if not exists "widget_user_id" text;

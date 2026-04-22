@@ -1,0 +1,2 @@
+CREATE TRIGGER on_agent_created AFTER INSERT ON public.agents FOR EACH ROW EXECUTE FUNCTION handle_agent_creation();
+CREATE TRIGGER on_conversation_created AFTER INSERT ON public.conversations FOR EACH ROW EXECUTE FUNCTION handle_conversation_creation();
